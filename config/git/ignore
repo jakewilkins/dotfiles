@@ -40,3 +40,5 @@ tags*
 .local.vimrc
 projections.json
 .projections.json
+
+**/.claude/settings.local.json

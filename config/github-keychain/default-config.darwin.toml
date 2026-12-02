@@ -11,6 +11,14 @@ path = 'jakewilkins'
 client_id = 'Iv1.dd5706e72cfeb9d8'
 
 [[app_configs]]
+path = 'tolerable-tech'
+client_id = 'Iv1.dd5706e72cfeb9d8'
+
+[[app_configs]]
+path = 'beccakatewilkins'
+client_id = 'Iv1.dd5706e72cfeb9d8'
+
+[[app_configs]]
 path = 'not-github'
 client_id = 'Iv1.0d8235be0345f60f'
 

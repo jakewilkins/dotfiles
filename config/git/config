@@ -28,6 +28,7 @@
 
 [commit]
 	verbose = true
+	gpgsign = true
 
 [core]
 	editor = nvim
@@ -60,6 +61,7 @@
 [user]
 	name = "Jake Wilkins"
 	# email is set per-machine in ~/.config/git/personal
+	signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIL5y4SW5kmjyDh8oItDllU7zEt9C3QF94Z4Gtu64rO6T
 
 [init]
 	defaultBranch = main
@@ -71,8 +73,14 @@
 	default = current
 
 [credential]
-	helper = github-keychain
+	helper = /Users/jsw/bin/git-credential-github-keychain
 	useHttpPath = true
 
 [protocol]
 	version = 2
+[gpg]
+	format = ssh
+[advice]
+	diverging = false
+[gpg "ssh"]
+	program = /Applications/1Password.app/Contents/MacOS/op-ssh-sign
