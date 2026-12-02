@@ -13,6 +13,8 @@ brew "fzf"
 brew "jq"
 brew "luajit", args: ["HEAD"]
 brew "neovim"#, args: ["HEAD"]
-brew "ripgrep"
+# Homebrew has no Intel Mac bottles; building ripgrep from source drags in
+# llvm + rust (hours). install-brew-dependencies grabs the release binary instead.
+brew "ripgrep" unless OS.mac? && Hardware::CPU.intel?
 brew "tmux"
 #brew "universal-ctags/universal-ctags/universal-ctags"#, args: ["HEAD"]
